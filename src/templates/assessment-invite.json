@@ -1,0 +1,187 @@
+{
+  "version": 2,
+  "settings": {
+    "width": 640,
+    "outerBg": "#eef7fc",
+    "contentBg": "#ffffff",
+    "fontFamily": "Arial, Helvetica, sans-serif",
+    "baseFontSize": 14,
+    "textColor": "#254166",
+    "radius": 22,
+    "palette": {
+      "navy": "#082e6f",
+      "blue": "#0870c5",
+      "orange": "#ff641c",
+      "lime": "#80b600",
+      "text": "#254166",
+      "pale": "#eef7fc"
+    }
+  },
+  "blocks": [
+    {
+      "id": "ai-banner",
+      "type": "image",
+      "props": {
+        "src": "https://res.cloudinary.com/vcmbh1dy/image/upload/v1787127981/banner-ilead.jpg",
+        "alt": "iSMART - Đánh giá năng lực Tiếng Anh",
+        "width": "full",
+        "align": "center",
+        "radius": 0
+      },
+      "style": {
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "paddingX": 0
+      }
+    },
+    {
+      "id": "ai-title",
+      "type": "heading",
+      "props": {
+        "html": "MỜI BA MẸ ĐĂNG KÝ ĐÁNH GIÁ NĂNG LỰC TIẾNG ANH MIỄN PHÍ CHO CON 🎓",
+        "level": 1,
+        "color": "#082e6f",
+        "fontSize": 22
+      },
+      "style": {
+        "paddingTop": 28,
+        "paddingBottom": 0,
+        "paddingX": 34,
+        "align": "center"
+      }
+    },
+    {
+      "id": "ai-intro",
+      "type": "text",
+      "props": {
+        "html": "<p>Kính gửi Quý Phụ huynh,</p><p>Thấu hiểu mong muốn đồng hành và định hướng lộ trình học tập chuẩn xác cho con ngay từ đầu, Trung tâm Tiếng Anh iSMART trân trọng gửi tặng bé suất tham gia <strong>Bài đánh giá năng lực Tiếng Anh 4 kỹ năng (Hoàn toàn miễn phí)</strong>.</p>"
+      },
+      "style": {
+        "paddingTop": 20,
+        "paddingBottom": 15,
+        "paddingX": 34,
+        "align": "justify"
+      }
+    },
+    {
+      "id": "ai-structure",
+      "type": "infoCard",
+      "props": {
+        "title": "📌 CẤU TRÚC BÀI ĐÁNH GIÁ (TỔNG 45 PHÚT)",
+        "headerBg": "#082e6f",
+        "headerColor": "#ffffff",
+        "bodyBlocks": [
+          {
+            "id": "ai-structure-list",
+            "type": "list",
+            "props": {
+              "marker": "•",
+              "markerColor": "#ff641c",
+              "items": [
+                {
+                  "html": "<strong>Kỹ năng Nghe – Đọc – Viết (35 phút):</strong> Thực hiện trực tuyến linh hoạt qua Google Form."
+                },
+                {
+                  "html": "<strong>Kỹ năng Nói (10 phút):</strong> Đánh giá trực tiếp 1-1 qua Zoom, giúp kiểm tra phản xạ giao tiếp và phát âm thực tế của bé."
+                }
+              ]
+            },
+            "style": {
+              "paddingTop": 4,
+              "paddingBottom": 4,
+              "paddingX": 0
+            }
+          }
+        ]
+      },
+      "style": {
+        "paddingTop": 0,
+        "paddingBottom": 24,
+        "paddingX": 34
+      }
+    },
+    {
+      "id": "ai-benefits",
+      "type": "infoCard",
+      "props": {
+        "title": "🎁 QUYỀN LỢI DÀNH CHO PHỤ HUYNH & HỌC SINH",
+        "headerBg": "#082e6f",
+        "headerColor": "#ffffff",
+        "bodyBlocks": [
+          {
+            "id": "ai-benefits-list",
+            "type": "list",
+            "props": {
+              "marker": "✓",
+              "markerColor": "#ff641c",
+              "items": [
+                {
+                  "html": "Nhận bảng phân tích chi tiết điểm mạnh – điểm cần cải thiện của con."
+                },
+                {
+                  "html": "Được tư vấn lộ trình học tập cá nhân hóa phù hợp với trình độ và mục tiêu."
+                }
+              ]
+            },
+            "style": {
+              "paddingTop": 4,
+              "paddingBottom": 4,
+              "paddingX": 0
+            }
+          }
+        ]
+      },
+      "style": {
+        "paddingTop": 0,
+        "paddingBottom": 24,
+        "paddingX": 34
+      }
+    },
+    {
+      "id": "ai-register",
+      "type": "text",
+      "props": {
+        "html": "<p>🎯 <strong>Cách thức đăng ký:</strong> Ba mẹ vui lòng để lại bình luận hoặc nhắn tin trực tiếp thông tin (Họ tên bé, Năm sinh, Số điện thoại) để iSMART liên hệ xếp lịch sớm nhất.</p><p>📞 <strong>Hotline tư vấn trực tiếp: 0967 417 895</strong></p>"
+      },
+      "style": {
+        "paddingTop": 22,
+        "paddingBottom": 12,
+        "paddingX": 34,
+        "align": "justify",
+        "bg": "#eef7fc"
+      }
+    },
+    {
+      "id": "ai-cta",
+      "type": "button",
+      "props": {
+        "label": "Gọi hotline 0967 417 895",
+        "url": "tel:0967417895",
+        "align": "center",
+        "variant": "solid",
+        "color": "#ff641c"
+      },
+      "style": {
+        "paddingTop": 4,
+        "paddingBottom": 24,
+        "paddingX": 34,
+        "bg": "#eef7fc"
+      }
+    },
+    {
+      "id": "ai-footer",
+      "type": "footer",
+      "props": {
+        "html": "<p>Trân trọng cảm ơn Quý Phụ huynh!</p><p><strong>iSMART Education</strong></p>",
+        "bg": "#082e6f",
+        "color": "#ffffff"
+      },
+      "style": {
+        "paddingTop": 25,
+        "paddingBottom": 34,
+        "paddingX": 34,
+        "align": "center"
+      }
+    }
+  ]
+}

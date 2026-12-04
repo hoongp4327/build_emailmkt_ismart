@@ -1,0 +1,154 @@
+{
+  "version": 2,
+  "settings": {
+    "width": 640,
+    "outerBg": "#eef7fc",
+    "contentBg": "#ffffff",
+    "fontFamily": "Arial, Helvetica, sans-serif",
+    "baseFontSize": 14,
+    "textColor": "#254166",
+    "radius": 22,
+    "palette": {
+      "navy": "#082e6f",
+      "blue": "#0870c5",
+      "orange": "#ff641c",
+      "lime": "#80b600",
+      "text": "#254166",
+      "pale": "#eef7fc"
+    }
+  },
+  "blocks": [
+    {
+      "id": "mr-banner",
+      "type": "image",
+      "props": {
+        "src": "https://res.cloudinary.com/vcmbh1dy/image/upload/v1789115397/emailmkt-ismart/banner-1f69d87d-2ab5-4e1c-979d-435e30def71e.jpg",
+        "alt": "iSMART - Tiếng Trung HSK",
+        "width": "full",
+        "align": "center",
+        "radius": 0
+      },
+      "style": {
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "paddingX": 0
+      }
+    },
+    {
+      "id": "mr-title",
+      "type": "heading",
+      "props": {
+        "html": "BÁO CÁO HỌC TẬP GIỮA KHÓA – TIẾNG TRUNG HSK",
+        "level": 1,
+        "color": "#082e6f",
+        "fontSize": 22
+      },
+      "style": {
+        "paddingTop": 28,
+        "paddingBottom": 0,
+        "paddingX": 34,
+        "align": "center"
+      }
+    },
+    {
+      "id": "mr-intro",
+      "type": "text",
+      "props": {
+        "html": "<p>Kính gửi Anh/Chị <strong>[Tên học viên]</strong>,</p><p>iSMART Education trân trọng gửi Anh/Chị Báo cáo học tập giữa khóa chương trình Tiếng Trung HSK – Lớp <strong>[Mã lớp]</strong>.</p>"
+      },
+      "style": {
+        "paddingTop": 20,
+        "paddingBottom": 15,
+        "paddingX": 34,
+        "align": "justify"
+      }
+    },
+    {
+      "id": "mr-content",
+      "type": "infoCard",
+      "props": {
+        "title": "NỘI DUNG BÁO CÁO",
+        "headerBg": "#082e6f",
+        "headerColor": "#ffffff",
+        "bodyBlocks": [
+          {
+            "id": "mr-content-list",
+            "type": "list",
+            "props": {
+              "marker": "✓",
+              "markerColor": "#ff641c",
+              "items": [
+                {
+                  "html": "Điểm chuyên cần"
+                },
+                {
+                  "html": "Kết quả kiểm tra kỹ năng Nghe & Đọc hiểu"
+                },
+                {
+                  "html": "Kết quả kiểm tra Khẩu ngữ"
+                },
+                {
+                  "html": "Nhận xét của giáo viên"
+                }
+              ]
+            },
+            "style": {
+              "paddingTop": 4,
+              "paddingBottom": 4,
+              "paddingX": 0
+            }
+          },
+          {
+            "id": "mr-content-btn",
+            "type": "button",
+            "props": {
+              "label": "Xem báo cáo học tập",
+              "url": "#",
+              "align": "center",
+              "variant": "solid",
+              "color": "#0870c5"
+            },
+            "style": {
+              "paddingTop": 8,
+              "paddingBottom": 8,
+              "paddingX": 0
+            }
+          }
+        ]
+      },
+      "style": {
+        "paddingTop": 0,
+        "paddingBottom": 24,
+        "paddingX": 34
+      }
+    },
+    {
+      "id": "mr-closing",
+      "type": "text",
+      "props": {
+        "html": "<p>Báo cáo giúp Anh/Chị theo dõi kết quả học tập trong quá trình học, đồng thời là cơ sở để giáo viên có sự hỗ trợ phù hợp khi cần.</p><p>iSMART Education trân trọng cảm ơn Anh/Chị đã luôn đồng hành cùng chương trình và hoàn thành bài kiểm tra giữa khóa.</p><p>Kính chúc Anh/Chị duy trì tinh thần học tập tích cực và đạt được nhiều kết quả tốt.</p>"
+      },
+      "style": {
+        "paddingTop": 0,
+        "paddingBottom": 25,
+        "paddingX": 34,
+        "align": "justify"
+      }
+    },
+    {
+      "id": "mr-footer",
+      "type": "footer",
+      "props": {
+        "html": "<p>Trân trọng,</p><p><strong>iSMART Education</strong></p>",
+        "bg": "#082e6f",
+        "color": "#ffffff"
+      },
+      "style": {
+        "paddingTop": 25,
+        "paddingBottom": 34,
+        "paddingX": 34,
+        "align": "center"
+      }
+    }
+  ]
+}

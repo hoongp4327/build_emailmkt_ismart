@@ -1,0 +1,132 @@
+{
+  "version": 2,
+  "settings": {
+    "width": 640,
+    "outerBg": "#eef7fc",
+    "contentBg": "#ffffff",
+    "fontFamily": "Arial, Helvetica, sans-serif",
+    "baseFontSize": 14,
+    "textColor": "#254166",
+    "radius": 22,
+    "palette": {
+      "navy": "#082e6f",
+      "blue": "#0870c5",
+      "orange": "#ff641c",
+      "lime": "#80b600",
+      "text": "#254166",
+      "pale": "#eef7fc"
+    }
+  },
+  "blocks": [
+    {
+      "id": "dr-banner",
+      "type": "image",
+      "props": {
+        "src": "https://res.cloudinary.com/vcmbh1dy/image/upload/v1789115397/emailmkt-ismart/banner-1f69d87d-2ab5-4e1c-979d-435e30def71e.jpg",
+        "alt": "iSMART - Tiếng Trung",
+        "width": "full",
+        "align": "center",
+        "radius": 0
+      },
+      "style": {
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "paddingX": 0
+      }
+    },
+    {
+      "id": "dr-title",
+      "type": "heading",
+      "props": {
+        "html": "PHẢN HỒI VỀ ĐỀ XUẤT BẢO LƯU KHÓA HỌC TIẾNG TRUNG",
+        "level": 1,
+        "color": "#082e6f",
+        "fontSize": 22
+      },
+      "style": {
+        "paddingTop": 28,
+        "paddingBottom": 0,
+        "paddingX": 34,
+        "align": "center"
+      }
+    },
+    {
+      "id": "dr-intro",
+      "type": "text",
+      "props": {
+        "html": "<p>Kính gửi Anh/Chị <strong>[Tên học viên]</strong>,</p><p>iSMART Education trân trọng cảm ơn Anh/Chị đã chủ động chia sẻ về tình hình học tập và đề xuất bảo lưu khóa học.</p><p>Phòng Vận hành Học thuật đã tiếp nhận thông tin của Anh/Chị. Để có cơ sở xem xét đề xuất theo quy định hiện hành của chương trình, iSMART xin gửi kèm <strong>Đơn đề nghị bảo lưu khóa học</strong>.</p>"
+      },
+      "style": {
+        "paddingTop": 20,
+        "paddingBottom": 15,
+        "paddingX": 34,
+        "align": "justify"
+      }
+    },
+    {
+      "id": "dr-steps",
+      "type": "infoCard",
+      "props": {
+        "title": "ANH/CHỊ VUI LÒNG",
+        "headerBg": "#082e6f",
+        "headerColor": "#ffffff",
+        "bodyBlocks": [
+          {
+            "id": "dr-steps-list",
+            "type": "list",
+            "props": {
+              "marker": "👉",
+              "markerColor": "#ff641c",
+              "items": [
+                {
+                  "html": "Điền đầy đủ các thông tin theo mẫu;"
+                },
+                {
+                  "html": "Ký xác nhận và gửi lại đơn qua email này."
+                }
+              ]
+            },
+            "style": {
+              "paddingTop": 4,
+              "paddingBottom": 4,
+              "paddingX": 0
+            }
+          }
+        ]
+      },
+      "style": {
+        "paddingTop": 0,
+        "paddingBottom": 24,
+        "paddingX": 34
+      }
+    },
+    {
+      "id": "dr-closing",
+      "type": "text",
+      "props": {
+        "html": "<p>Sau khi nhận được đơn đề nghị, iSMART sẽ tiến hành xem xét đơn căn cứ theo chính sách bảo lưu của chương trình và phản hồi kết quả đến Anh/Chị trong thời gian sớm nhất.</p><p>Nếu cần thêm thông tin hoặc hỗ trợ, Anh/Chị vui lòng phản hồi email này để được Phòng Vận hành Học thuật giải đáp kịp thời.</p>"
+      },
+      "style": {
+        "paddingTop": 0,
+        "paddingBottom": 25,
+        "paddingX": 34,
+        "align": "justify"
+      }
+    },
+    {
+      "id": "dr-footer",
+      "type": "footer",
+      "props": {
+        "html": "<p>Trân trọng,</p><p><strong>Phòng Vận hành Học thuật</strong><br>iSMART Education</p><p>Hotline: 0967 417 895</p>",
+        "bg": "#082e6f",
+        "color": "#ffffff"
+      },
+      "style": {
+        "paddingTop": 25,
+        "paddingBottom": 34,
+        "paddingX": 34,
+        "align": "center"
+      }
+    }
+  ]
+}

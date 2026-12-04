@@ -1,0 +1,267 @@
+{
+  "version": 2,
+  "settings": {
+    "width": 640,
+    "outerBg": "#eef7fc",
+    "contentBg": "#ffffff",
+    "fontFamily": "Arial, Helvetica, sans-serif",
+    "baseFontSize": 14,
+    "textColor": "#254166",
+    "radius": 22,
+    "palette": {
+      "navy": "#082e6f",
+      "blue": "#0870c5",
+      "orange": "#ff641c",
+      "lime": "#80b600",
+      "text": "#254166",
+      "pale": "#eef7fc"
+    }
+  },
+  "blocks": [
+    {
+      "id": "ag-banner",
+      "type": "image",
+      "props": {
+        "src": "https://res.cloudinary.com/vcmbh1dy/image/upload/v1787127981/banner-ilead.jpg",
+        "alt": "iSMART - Chương trình Tiếng Anh Online iLEAD",
+        "width": "full",
+        "align": "center",
+        "radius": 0
+      },
+      "style": {
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "paddingX": 0
+      }
+    },
+    {
+      "id": "ag-title",
+      "type": "heading",
+      "props": {
+        "html": "HƯỚNG DẪN THAM GIA ĐÁNH GIÁ NĂNG LỰC TIẾNG ANH – CHƯƠNG TRÌNH TIẾNG ANH ONLINE iLEAD",
+        "level": 1,
+        "color": "#082e6f",
+        "fontSize": 22
+      },
+      "style": {
+        "paddingTop": 28,
+        "paddingBottom": 0,
+        "paddingX": 34,
+        "align": "center"
+      }
+    },
+    {
+      "id": "ag-intro",
+      "type": "text",
+      "props": {
+        "html": "<p>Kính gửi Quý Phụ huynh và Học sinh <strong>[Tên học sinh]</strong>,</p><p>iSMART Education trân trọng cảm ơn Quý Phụ huynh đã tin tưởng lựa chọn và đăng ký cho học sinh tham gia Bài đánh giá năng lực tiếng Anh - Chương trình Tiếng Anh trực tuyến iLEAD.</p><p>iSMART xin gửi thông tin tham gia như sau:</p>"
+      },
+      "style": {
+        "paddingTop": 20,
+        "paddingBottom": 15,
+        "paddingX": 34,
+        "align": "justify"
+      }
+    },
+    {
+      "id": "ag-lrw",
+      "type": "infoCard",
+      "props": {
+        "title": "1. KỸ NĂNG LISTENING, READING & WRITING",
+        "headerBg": "#082e6f",
+        "headerColor": "#ffffff",
+        "bodyBlocks": [
+          {
+            "id": "ag-lrw-list",
+            "type": "list",
+            "props": {
+              "marker": "⏰",
+              "markerColor": "#ff641c",
+              "items": [
+                {
+                  "html": "<strong>Hạn hoàn thành:</strong> Trước [giờ], [Thứ], ngày [dd/mm/yyyy]."
+                }
+              ]
+            },
+            "style": {
+              "paddingTop": 4,
+              "paddingBottom": 4,
+              "paddingX": 0
+            }
+          },
+          {
+            "id": "ag-lrw-btn",
+            "type": "button",
+            "props": {
+              "label": "Làm bài tại đây",
+              "url": "#",
+              "align": "center",
+              "variant": "solid",
+              "color": "#0870c5"
+            },
+            "style": {
+              "paddingTop": 8,
+              "paddingBottom": 8,
+              "paddingX": 0
+            }
+          }
+        ]
+      },
+      "style": {
+        "paddingTop": 0,
+        "paddingBottom": 24,
+        "paddingX": 34
+      }
+    },
+    {
+      "id": "ag-speaking",
+      "type": "infoCard",
+      "props": {
+        "title": "2. KỸ NĂNG SPEAKING",
+        "headerBg": "#082e6f",
+        "headerColor": "#ffffff",
+        "bodyBlocks": [
+          {
+            "id": "ag-speaking-list",
+            "type": "list",
+            "props": {
+              "marker": "📌",
+              "markerColor": "#ff641c",
+              "items": [
+                {
+                  "html": "<strong>Thời gian:</strong> [giờ], [Thứ], ngày [dd/mm/yyyy]."
+                },
+                {
+                  "html": "<strong>Hình thức:</strong> Trực tuyến qua Zoom"
+                },
+                {
+                  "html": "<strong>ID cuộc họp:</strong> [ID Zoom]"
+                },
+                {
+                  "html": "<strong>Mật mã:</strong> [Mật mã]"
+                }
+              ]
+            },
+            "style": {
+              "paddingTop": 4,
+              "paddingBottom": 4,
+              "paddingX": 0
+            }
+          },
+          {
+            "id": "ag-speaking-btn",
+            "type": "button",
+            "props": {
+              "label": "Tham gia Zoom",
+              "url": "#",
+              "align": "center",
+              "variant": "solid",
+              "color": "#0870c5"
+            },
+            "style": {
+              "paddingTop": 8,
+              "paddingBottom": 8,
+              "paddingX": 0
+            }
+          }
+        ]
+      },
+      "style": {
+        "paddingTop": 0,
+        "paddingBottom": 24,
+        "paddingX": 34
+      }
+    },
+    {
+      "id": "ag-result",
+      "type": "infoCard",
+      "props": {
+        "title": "3. TRA CỨU KẾT QUẢ",
+        "headerBg": "#082e6f",
+        "headerColor": "#ffffff",
+        "bodyBlocks": [
+          {
+            "id": "ag-result-text",
+            "type": "text",
+            "props": {
+              "html": "<p>Kết quả kiểm tra được cập nhật trong vòng 24 giờ sau khi học sinh hoàn thành bài kiểm tra.</p>"
+            },
+            "style": {
+              "paddingTop": 0,
+              "paddingBottom": 8,
+              "paddingX": 0,
+              "align": "justify"
+            }
+          },
+          {
+            "id": "ag-result-list",
+            "type": "list",
+            "props": {
+              "marker": "👉",
+              "markerColor": "#ff641c",
+              "items": [
+                {
+                  "html": "<strong>Mã học sinh:</strong> [Mã học sinh]"
+                }
+              ]
+            },
+            "style": {
+              "paddingTop": 4,
+              "paddingBottom": 4,
+              "paddingX": 0
+            }
+          },
+          {
+            "id": "ag-result-btn",
+            "type": "button",
+            "props": {
+              "label": "Tra cứu kết quả",
+              "url": "#",
+              "align": "center",
+              "variant": "solid",
+              "color": "#ff641c"
+            },
+            "style": {
+              "paddingTop": 8,
+              "paddingBottom": 8,
+              "paddingX": 0
+            }
+          }
+        ]
+      },
+      "style": {
+        "paddingTop": 0,
+        "paddingBottom": 24,
+        "paddingX": 34
+      }
+    },
+    {
+      "id": "ag-closing",
+      "type": "text",
+      "props": {
+        "html": "<p>Căn cứ vào kết quả kiểm tra, iSMART sẽ tư vấn khóa học phù hợp với năng lực và nhu cầu học tập của học sinh.</p><p>Kính mong Quý Phụ huynh khích lệ học sinh hoàn thành đầy đủ bài kiểm tra đúng thời hạn và tham gia phần Speaking theo lịch hẹn.</p>"
+      },
+      "style": {
+        "paddingTop": 0,
+        "paddingBottom": 25,
+        "paddingX": 34,
+        "align": "justify"
+      }
+    },
+    {
+      "id": "ag-footer",
+      "type": "footer",
+      "props": {
+        "html": "<p>Trân trọng,</p><p><strong>iSMART Education</strong></p><p>Hotline: 0967 417 895</p>",
+        "bg": "#082e6f",
+        "color": "#ffffff"
+      },
+      "style": {
+        "paddingTop": 25,
+        "paddingBottom": 34,
+        "paddingX": 34,
+        "align": "center"
+      }
+    }
+  ]
+}

@@ -38,10 +38,10 @@
       "id": "mr-title",
       "type": "heading",
       "props": {
-        "html": "BÁO CÁO HỌC TẬP GIỮA KHÓA – TIẾNG TRUNG HSK",
+        "html": "[ISMART EDUCATION] Báo cáo học tập giữa khóa – Tiếng Trung HSK - [Mã lớp]",
         "level": 1,
         "color": "#082e6f",
-        "fontSize": 22
+        "fontSize": 21
       },
       "style": {
         "paddingTop": 28,
@@ -51,74 +51,42 @@
       }
     },
     {
-      "id": "mr-intro",
+      "id": "mr-body",
       "type": "text",
       "props": {
-        "html": "<p>Kính gửi Anh/Chị <strong>[Tên học viên]</strong>,</p><p>iSMART Education trân trọng gửi Anh/Chị Báo cáo học tập giữa khóa chương trình Tiếng Trung HSK – Lớp <strong>[Mã lớp]</strong>.</p>"
+        "html": "<p>Kính gửi Anh/Chị [Tên học viên],</p><p>ISMART Education trân trọng gửi Anh/Chị Báo cáo học tập giữa khóa chương trình Tiếng Trung HSK.</p><p>Báo cáo học tập Anh/Chị theo dõi tại link <a href=\"#\">[link báo cáo]</a>, bao gồm:</p>"
       },
       "style": {
         "paddingTop": 20,
-        "paddingBottom": 15,
+        "paddingBottom": 0,
         "paddingX": 34,
         "align": "justify"
       }
     },
     {
-      "id": "mr-content",
-      "type": "infoCard",
+      "id": "mr-list",
+      "type": "list",
       "props": {
-        "title": "NỘI DUNG BÁO CÁO",
-        "headerBg": "#082e6f",
-        "headerColor": "#ffffff",
-        "bodyBlocks": [
+        "marker": "•",
+        "markerColor": "#ff641c",
+        "items": [
           {
-            "id": "mr-content-list",
-            "type": "list",
-            "props": {
-              "marker": "✓",
-              "markerColor": "#ff641c",
-              "items": [
-                {
-                  "html": "Điểm chuyên cần"
-                },
-                {
-                  "html": "Kết quả kiểm tra kỹ năng Nghe & Đọc hiểu"
-                },
-                {
-                  "html": "Kết quả kiểm tra Khẩu ngữ"
-                },
-                {
-                  "html": "Nhận xét của giáo viên"
-                }
-              ]
-            },
-            "style": {
-              "paddingTop": 4,
-              "paddingBottom": 4,
-              "paddingX": 0
-            }
+            "html": "Điểm chuyên cần"
           },
           {
-            "id": "mr-content-btn",
-            "type": "button",
-            "props": {
-              "label": "Xem báo cáo học tập",
-              "url": "#",
-              "align": "center",
-              "variant": "solid",
-              "color": "#0870c5"
-            },
-            "style": {
-              "paddingTop": 8,
-              "paddingBottom": 8,
-              "paddingX": 0
-            }
+            "html": "Kết quả kiểm tra kỹ năng Nghe & Đọc hiểu"
+          },
+          {
+            "html": "Kết quả kiểm tra Khẩu ngữ"
+          },
+          {
+            "html": "Nhận xét của giáo viên"
           }
         ]
       },
       "style": {
-        "paddingTop": 0,
-        "paddingBottom": 24,
+        "paddingTop": 6,
+        "paddingBottom": 6,
         "paddingX": 34
       }
     },
@@ -126,10 +94,10 @@
       "id": "mr-closing",
       "type": "text",
       "props": {
-        "html": "<p>Báo cáo giúp Anh/Chị theo dõi kết quả học tập trong quá trình học, đồng thời là cơ sở để giáo viên có sự hỗ trợ phù hợp khi cần.</p><p>iSMART Education trân trọng cảm ơn Anh/Chị đã luôn đồng hành cùng chương trình và hoàn thành bài kiểm tra giữa khóa.</p><p>Kính chúc Anh/Chị duy trì tinh thần học tập tích cực và đạt được nhiều kết quả tốt.</p>"
+        "html": "<p>Báo cáo giúp Anh/Chị theo dõi kết quả học tập trong quá trình học, đồng thời là cơ sở để giáo viên có sự hỗ trợ phù hợp khi cần.</p><p>ISMART Education trân trọng cảm ơn Anh/Chị đã luôn đồng hành cùng chương trình và hoàn thành bài kiểm tra giữa khóa.</p><p>Kính chúc Anh/Chị duy trì tinh thần học tập tích cực và đạt được nhiều kết quả tốt.</p>"
       },
       "style": {
-        "paddingTop": 0,
+        "paddingTop": 10,
         "paddingBottom": 25,
         "paddingX": 34,
         "align": "justify"
@@ -139,7 +107,7 @@
       "id": "mr-footer",
       "type": "footer",
       "props": {
-        "html": "<p>Trân trọng,</p><p><strong>iSMART Education</strong></p>",
+        "html": "<p>Trân trọng,</p><p>ISMART Education</p>",
         "bg": "#082e6f",
         "color": "#ffffff"
       },

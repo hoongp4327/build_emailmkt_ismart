@@ -38,10 +38,10 @@
       "id": "ag-title",
       "type": "heading",
       "props": {
-        "html": "HƯỚNG DẪN THAM GIA ĐÁNH GIÁ NĂNG LỰC TIẾNG ANH – CHƯƠNG TRÌNH TIẾNG ANH ONLINE iLEAD",
+        "html": "[iSMART Education] HƯỚNG DẪN THAM GIA ĐÁNH GIÁ NĂNG LỰC TIẾNG ANH – CHƯƠNG TRÌNH TIẾNG ANH ONLINE iLEAD",
         "level": 1,
         "color": "#082e6f",
-        "fontSize": 22
+        "fontSize": 21
       },
       "style": {
         "paddingTop": 28,
@@ -54,7 +54,7 @@
       "id": "ag-intro",
       "type": "text",
       "props": {
-        "html": "<p>Kính gửi Quý Phụ huynh và Học sinh <strong>[Tên học sinh]</strong>,</p><p>iSMART Education trân trọng cảm ơn Quý Phụ huynh đã tin tưởng lựa chọn và đăng ký cho học sinh tham gia Bài đánh giá năng lực tiếng Anh - Chương trình Tiếng Anh trực tuyến iLEAD.</p><p>iSMART xin gửi thông tin tham gia như sau:</p>"
+        "html": "<p>Quý Phụ huynh và Học sinh [Tên học sinh],</p><p>iSMART Education trân trọng cảm ơn Quý Phụ huynh đã tin tưởng lựa chọn và đăng ký cho học sinh tham gia Bài đánh giá năng lực tiếng Anh - Chương trình Tiếng Anh trực tuyến iLEAD.</p><p>iSMART xin gửi thông tin tham gia như sau:</p>"
       },
       "style": {
         "paddingTop": 20,
@@ -67,7 +67,7 @@
       "id": "ag-lrw",
       "type": "infoCard",
       "props": {
-        "title": "1. KỸ NĂNG LISTENING, READING & WRITING",
+        "title": "1. Kỹ năng Listening, Reading & Writing",
         "headerBg": "#082e6f",
         "headerColor": "#ffffff",
         "bodyBlocks": [
@@ -75,33 +75,20 @@
             "id": "ag-lrw-list",
             "type": "list",
             "props": {
-              "marker": "⏰",
+              "marker": "•",
               "markerColor": "#ff641c",
               "items": [
                 {
-                  "html": "<strong>Hạn hoàn thành:</strong> Trước [giờ], [Thứ], ngày [dd/mm/yyyy]."
+                  "html": "Link làm bài: <a href=\"#\">[Tại đây]</a>"
+                },
+                {
+                  "html": "Hạn hoàn thành: Trước [giờ], [Thứ], ngày [dd/mm/yyyy]."
                 }
               ]
             },
             "style": {
               "paddingTop": 4,
               "paddingBottom": 4,
-              "paddingX": 0
-            }
-          },
-          {
-            "id": "ag-lrw-btn",
-            "type": "button",
-            "props": {
-              "label": "Làm bài tại đây",
-              "url": "#",
-              "align": "center",
-              "variant": "solid",
-              "color": "#0870c5"
-            },
-            "style": {
-              "paddingTop": 8,
-              "paddingBottom": 8,
               "paddingX": 0
             }
           }
@@ -117,7 +104,7 @@
       "id": "ag-speaking",
       "type": "infoCard",
       "props": {
-        "title": "2. KỸ NĂNG SPEAKING",
+        "title": "2. Kỹ năng Speaking",
         "headerBg": "#082e6f",
         "headerColor": "#ffffff",
         "bodyBlocks": [
@@ -125,42 +112,29 @@
             "id": "ag-speaking-list",
             "type": "list",
             "props": {
-              "marker": "📌",
+              "marker": "•",
               "markerColor": "#ff641c",
               "items": [
                 {
-                  "html": "<strong>Thời gian:</strong> [giờ], [Thứ], ngày [dd/mm/yyyy]."
+                  "html": "Thời gian: [giờ], [Thứ], ngày [dd/mm/yyyy]."
                 },
                 {
-                  "html": "<strong>Hình thức:</strong> Trực tuyến qua Zoom"
+                  "html": "Hình thức: Trực tuyến qua Zoom"
                 },
                 {
-                  "html": "<strong>ID cuộc họp:</strong> [ID Zoom]"
+                  "html": "Link tham gia: <a href=\"#\">[Tại đây]</a>"
                 },
                 {
-                  "html": "<strong>Mật mã:</strong> [Mật mã]"
+                  "html": "ID cuộc họp: [ID Zoom]"
+                },
+                {
+                  "html": "Mật mã: [Mật mã]"
                 }
               ]
             },
             "style": {
               "paddingTop": 4,
               "paddingBottom": 4,
-              "paddingX": 0
-            }
-          },
-          {
-            "id": "ag-speaking-btn",
-            "type": "button",
-            "props": {
-              "label": "Tham gia Zoom",
-              "url": "#",
-              "align": "center",
-              "variant": "solid",
-              "color": "#0870c5"
-            },
-            "style": {
-              "paddingTop": 8,
-              "paddingBottom": 8,
               "paddingX": 0
             }
           }
@@ -176,7 +150,7 @@
       "id": "ag-result",
       "type": "infoCard",
       "props": {
-        "title": "3. TRA CỨU KẾT QUẢ",
+        "title": "3. Tra cứu kết quả",
         "headerBg": "#082e6f",
         "headerColor": "#ffffff",
         "bodyBlocks": [
@@ -188,7 +162,7 @@
             },
             "style": {
               "paddingTop": 0,
-              "paddingBottom": 8,
+              "paddingBottom": 6,
               "paddingX": 0,
               "align": "justify"
             }
@@ -197,33 +171,20 @@
             "id": "ag-result-list",
             "type": "list",
             "props": {
-              "marker": "👉",
+              "marker": "•",
               "markerColor": "#ff641c",
               "items": [
                 {
-                  "html": "<strong>Mã học sinh:</strong> [Mã học sinh]"
+                  "html": "Mã học sinh: [Mã học sinh]"
+                },
+                {
+                  "html": "Link tra cứu kết quả: <a href=\"#\">TẠI ĐÂY</a>"
                 }
               ]
             },
             "style": {
               "paddingTop": 4,
               "paddingBottom": 4,
-              "paddingX": 0
-            }
-          },
-          {
-            "id": "ag-result-btn",
-            "type": "button",
-            "props": {
-              "label": "Tra cứu kết quả",
-              "url": "#",
-              "align": "center",
-              "variant": "solid",
-              "color": "#ff641c"
-            },
-            "style": {
-              "paddingTop": 8,
-              "paddingBottom": 8,
               "paddingX": 0
             }
           }
@@ -252,7 +213,7 @@
       "id": "ag-footer",
       "type": "footer",
       "props": {
-        "html": "<p>Trân trọng,</p><p><strong>iSMART Education</strong></p><p>Hotline: 0967 417 895</p>",
+        "html": "<p>Trân trọng,</p>",
         "bg": "#082e6f",
         "color": "#ffffff"
       },

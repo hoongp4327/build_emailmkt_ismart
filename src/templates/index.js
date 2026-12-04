@@ -2,6 +2,7 @@ import ileadOfferDoc from './ilead-offer.json'
 import paymentNoticeDoc from './payment-notice.json'
 import assessmentInviteDoc from './assessment-invite.json'
 import assessmentGuideDoc from './assessment-guide.json'
+import classOpeningDoc from './class-opening.json'
 import midtermReportDoc from './midterm-report.json'
 import attendanceReminderDoc from './attendance-reminder.json'
 import courseCompletionDoc from './course-completion.json'
@@ -37,17 +38,24 @@ export const TEMPLATES = [
     doc: assessmentGuideDoc,
   },
   {
+    id: 'class-opening',
+    name: 'Thông báo khai giảng (HSK2+HSKK)',
+    badge: 'Mẫu khai giảng',
+    desc: 'Thông tin lớp, tài liệu, giáo trình, nhóm Zalo và lưu ý buổi đầu (thiết kế Canva)',
+    doc: classOpeningDoc,
+  },
+  {
     id: 'midterm-report',
     name: 'Gửi báo cáo học tập giữa khóa (HSK)',
     badge: 'Mẫu báo cáo',
-    desc: 'Nội dung báo cáo giữa khóa và nút xem báo cáo',
+    desc: 'Link báo cáo giữa khóa và các nội dung báo cáo',
     doc: midtermReportDoc,
   },
   {
     id: 'attendance-reminder',
     name: 'Nhắc nhở tham gia lớp học',
     badge: 'Mẫu nhắc nhở',
-    desc: 'Nhắc học viên vắng mặt, lợi ích khi đi học đều và kênh hỗ trợ',
+    desc: 'Nhắc học viên vắng mặt duy trì tham gia lớp học',
     doc: attendanceReminderDoc,
   },
   {
@@ -71,6 +79,7 @@ export {
   paymentNoticeDoc,
   assessmentInviteDoc,
   assessmentGuideDoc,
+  classOpeningDoc,
   midtermReportDoc,
   attendanceReminderDoc,
   courseCompletionDoc,

@@ -19,101 +19,29 @@
   },
   "blocks": [
     {
-      "id": "ar-banner",
-      "type": "image",
-      "props": {
-        "src": "https://res.cloudinary.com/vcmbh1dy/image/upload/v1789115397/emailmkt-ismart/banner-1f69d87d-2ab5-4e1c-979d-435e30def71e.jpg",
-        "alt": "iSMART - Tiếng Trung",
-        "width": "full",
-        "align": "center",
-        "radius": 0
-      },
-      "style": {
-        "paddingTop": 0,
-        "paddingBottom": 0,
-        "paddingX": 0
-      }
-    },
-    {
       "id": "ar-title",
       "type": "heading",
       "props": {
-        "html": "VỀ VIỆC DUY TRÌ THAM GIA LỚP HỌC TIẾNG TRUNG VÀ HỖ TRỢ HỌC TẬP",
+        "html": "[iSMART Education] Về việc duy trì tham gia lớp học Tiếng Trung và hỗ trợ học tập",
         "level": 1,
         "color": "#082e6f",
-        "fontSize": 22
+        "fontSize": 21
       },
       "style": {
-        "paddingTop": 28,
+        "paddingTop": 34,
         "paddingBottom": 0,
         "paddingX": 34,
         "align": "center"
       }
     },
     {
-      "id": "ar-intro",
+      "id": "ar-body",
       "type": "text",
       "props": {
-        "html": "<p>Kính gửi Quý học viên <strong>[Tên học viên]</strong>,</p><p>Phòng Vận hành Học thuật iSMART ghi nhận Anh/Chị <strong>[Tên]</strong> đã vắng mặt tại một số buổi học của lớp Tiếng Trung trong thời gian gần đây.</p><p>Với mong muốn hỗ trợ học viên duy trì hiệu quả học tập trong suốt khóa học, Phòng Vận hành Học thuật rất mong Anh/Chị sớm sắp xếp thời gian tham gia đầy đủ các buổi học.</p>"
+        "html": "<p>Kính gửi Quý học viên [Tên học viên],</p><p>Phòng Vận hành Học thuật iSMART ghi nhận [anh/chị] [Tên] đã vắng mặt tại một số buổi học của lớp Tiếng Trung trong thời gian gần đây.</p><p>Với mong muốn hỗ trợ học viên duy trì hiệu quả học tập trong suốt khóa học, Phòng Vận hành Học thuật rất mong [anh/chị] sớm sắp xếp thời gian tham gia đầy đủ các buổi học. Việc duy trì tham gia thường xuyên sẽ giúp [anh/chị] theo kịp tiến độ chương trình, có thêm cơ hội thực hành, tương tác với giáo viên và các học viên khác, từ đó đạt kết quả học tập tốt nhất.</p><p>Nếu [anh/chị] [Tên] có bất kỳ vướng mắc nào liên quan đến việc tham gia khóa học, vui lòng liên hệ với Phòng Vận hành Học thuật iSMART để được hỗ trợ kịp thời.</p><p>Rất mong được gặp lại [anh/chị] [Tên] trong các buổi học sắp tới. Kính chúc [anh/chị] sức khỏe và hoàn thành tốt khóa học.</p>"
       },
       "style": {
         "paddingTop": 20,
-        "paddingBottom": 15,
-        "paddingX": 34,
-        "align": "justify"
-      }
-    },
-    {
-      "id": "ar-benefits",
-      "type": "infoCard",
-      "props": {
-        "title": "LỢI ÍCH KHI THAM GIA ĐỀU ĐẶN",
-        "headerBg": "#082e6f",
-        "headerColor": "#ffffff",
-        "bodyBlocks": [
-          {
-            "id": "ar-benefits-list",
-            "type": "list",
-            "props": {
-              "marker": "✓",
-              "markerColor": "#ff641c",
-              "items": [
-                {
-                  "html": "Theo kịp tiến độ chương trình"
-                },
-                {
-                  "html": "Có thêm cơ hội thực hành"
-                },
-                {
-                  "html": "Tương tác với giáo viên và các học viên khác"
-                },
-                {
-                  "html": "Đạt kết quả học tập tốt nhất"
-                }
-              ]
-            },
-            "style": {
-              "paddingTop": 4,
-              "paddingBottom": 4,
-              "paddingX": 0
-            }
-          }
-        ]
-      },
-      "style": {
-        "paddingTop": 0,
-        "paddingBottom": 24,
-        "paddingX": 34
-      }
-    },
-    {
-      "id": "ar-closing",
-      "type": "text",
-      "props": {
-        "html": "<p>Nếu Anh/Chị <strong>[Tên]</strong> có bất kỳ vướng mắc nào liên quan đến việc tham gia khóa học, vui lòng liên hệ với Phòng Vận hành Học thuật iSMART để được hỗ trợ kịp thời.</p><p>Rất mong được gặp lại Anh/Chị trong các buổi học sắp tới. Kính chúc Anh/Chị sức khỏe và hoàn thành tốt khóa học.</p>"
-      },
-      "style": {
-        "paddingTop": 0,
         "paddingBottom": 25,
         "paddingX": 34,
         "align": "justify"
@@ -123,7 +51,7 @@
       "id": "ar-footer",
       "type": "footer",
       "props": {
-        "html": "<p>Trân trọng,</p><p><strong>Phòng Vận hành Học thuật</strong><br>iSMART Education</p><p>Hotline: 0967 417 895</p>",
+        "html": "<p>Trân trọng,<br>Phòng Vận hành Học thuật<br>iSMART Education</p>",
         "bg": "#082e6f",
         "color": "#ffffff"
       },

@@ -1,0 +1,299 @@
+{
+  "version": 2,
+  "settings": {
+    "width": 600,
+    "outerBg": "#fe4823",
+    "contentBg": "#ffffff",
+    "fontFamily": "Arial, Helvetica, sans-serif",
+    "baseFontSize": 14,
+    "textColor": "#222222",
+    "radius": 14,
+    "palette": {
+      "navy": "#082e6f",
+      "blue": "#0870c5",
+      "orange": "#ff641c",
+      "lime": "#80b600",
+      "text": "#254166",
+      "pale": "#eef7fc"
+    }
+  },
+  "blocks": [
+    {
+      "id": "co-banner",
+      "type": "image",
+      "props": {
+        "src": "https://res.cloudinary.com/vcmbh1dy/image/upload/v1796374293/emailmkt-ismart/image/image-fc31502c-c921-40ec-80f7-98aabcd1e675.jpg",
+        "alt": "iSMART - Tiếng Trung chuẩn lộ trình HSK + HSKK",
+        "width": "full",
+        "align": "center",
+        "radius": 0
+      },
+      "style": {
+        "paddingTop": 24,
+        "paddingBottom": 16,
+        "paddingX": 24,
+        "bg": "#fe4823"
+      }
+    },
+    {
+      "id": "co-intro",
+      "type": "text",
+      "props": {
+        "html": "<p>Kính gửi Quý Học viên,</p><p>Chào mừng Quý Học viên đến với lớp học <strong><span style=\"color:#214080\">Tiếng Trung HSK2+HSKK</span></strong> theo hình thức trực tuyến của iSMART. Rất vui được đồng hành cùng Quý Học viên trong hành trình nâng cao năng lực ngoại ngữ và phát triển bản thân.<br>Để chuẩn bị cho khóa học khai giảng vào ngày <strong><span style=\"color:#214080\">[dd/mm/yyyy]</span></strong>, iSMART xin gửi tới Quý Học viên các thông tin như sau:</p>"
+      },
+      "style": {
+        "paddingTop": 24,
+        "paddingBottom": 0,
+        "paddingX": 34,
+        "align": "justify"
+      }
+    },
+    {
+      "id": "co-sec1",
+      "type": "heading",
+      "props": {
+        "html": "1. Thông tin lớp học:",
+        "level": 3,
+        "color": "#214080",
+        "fontSize": 15
+      },
+      "style": {
+        "paddingTop": 14,
+        "paddingBottom": 4,
+        "paddingX": 34,
+        "align": "left"
+      }
+    },
+    {
+      "id": "co-list1",
+      "type": "list",
+      "props": {
+        "marker": "•",
+        "markerColor": "#3b3f44",
+        "items": [
+          {
+            "html": "Lớp học: Tiếng Trung HSK2+HSKK - [Mã lớp]"
+          },
+          {
+            "html": "Giáo viên: [Tên giáo viên] - Trình độ: [Trình độ] - Năng lực ngôn ngữ: [HSK]"
+          },
+          {
+            "html": "Lịch học: [giờ bắt đầu] - [giờ kết thúc], [Thứ] & [Thứ] hằng tuần"
+          },
+          {
+            "html": "Hình thức học: trực tuyến <span style=\"color:#fe4823\">🔗</span><a href=\"#\" style=\"color:#fe4823\">Link lớp học trực tuyến</a>"
+          }
+        ]
+      },
+      "style": {
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "paddingX": 34
+      }
+    },
+    {
+      "id": "co-sec2",
+      "type": "heading",
+      "props": {
+        "html": "2. Tài liệu đính kèm:",
+        "level": 3,
+        "color": "#214080",
+        "fontSize": 15
+      },
+      "style": {
+        "paddingTop": 14,
+        "paddingBottom": 4,
+        "paddingX": 34,
+        "align": "left"
+      }
+    },
+    {
+      "id": "co-list2",
+      "type": "list",
+      "props": {
+        "marker": "•",
+        "markerColor": "#3b3f44",
+        "items": [
+          {
+            "html": "Tài liệu học tập: <a href=\"#\" style=\"color:#fe4823\">File Audio</a>"
+          },
+          {
+            "html": "Recording lớp học: <a href=\"#\" style=\"color:#fe4823\">Link</a>"
+          },
+          {
+            "html": "Web App ôn tập HSK2: <a href=\"https://ismart-hsk-2.netlify.app\" style=\"color:#fe4823\">Link</a>"
+          },
+          {
+            "html": "Sổ tay học viên: <a href=\"https://drive.google.com/file/d/1pDwR3AwXU1NaEE0M_kEo9HpFUYVGaDKW/view?usp=sharing\" style=\"color:#fe4823\">Link Sổ tay</a>"
+          },
+          {
+            "html": "Background lớp học: <a href=\"https://drive.google.com/file/d/1nQ-mrQ7Uc9D5_3XkKRJvT-V21CmWN_tr/view?usp=sharing\" style=\"color:#fe4823\">Background</a>"
+          }
+        ]
+      },
+      "style": {
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "paddingX": 34
+      }
+    },
+    {
+      "id": "co-sec3",
+      "type": "heading",
+      "props": {
+        "html": "3. Giáo trình khóa học:",
+        "level": 3,
+        "color": "#214080",
+        "fontSize": 15
+      },
+      "style": {
+        "paddingTop": 14,
+        "paddingBottom": 4,
+        "paddingX": 34,
+        "align": "left"
+      }
+    },
+    {
+      "id": "co-list3",
+      "type": "list",
+      "props": {
+        "marker": "•",
+        "markerColor": "#3b3f44",
+        "items": [
+          {
+            "html": "Giáo trình chuẩn HSK 2 - <a href=\"https://www.fahasa.com/combo-sach-giao-trinh-chuan-hsk-2-sach-bai-hoc-va-bai-tap-bo-2-cuon-tai-ban.html?fhs_campaign=SEARCH\" style=\"color:#fe4823\">Link sách tham khảo</a><br><em><span style=\"font-size:12px\">(Quý Học viên vui lòng mua giáo trình bản in sớm nhằm chuẩn bị tốt nhất cho quá trình học tập và thực hành trên lớp.)</span></em>"
+          }
+        ]
+      },
+      "style": {
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "paddingX": 34
+      }
+    },
+    {
+      "id": "co-zalo",
+      "type": "text",
+      "props": {
+        "html": "<p>Để thuận tiện trong việc trao đổi thông tin và cập nhật các thông báo trong suốt khóa học, iSMART sẽ sử dụng nhóm Zalo làm kênh liên lạc chính:</p>"
+      },
+      "style": {
+        "paddingTop": 16,
+        "paddingBottom": 4,
+        "paddingX": 34,
+        "align": "justify"
+      }
+    },
+    {
+      "id": "co-zalo-btn",
+      "type": "button",
+      "props": {
+        "label": "CLICK VÀO ĐÂY ĐỂ THAM GIA",
+        "url": "#",
+        "align": "center",
+        "variant": "solid",
+        "color": "#fe4823"
+      },
+      "style": {
+        "paddingTop": 4,
+        "paddingBottom": 12,
+        "paddingX": 34
+      }
+    },
+    {
+      "id": "co-note-title",
+      "type": "text",
+      "props": {
+        "html": "<p>⚠️<strong><span style=\"color:#214080\">Lưu ý cho buổi học đầu tiên</span></strong><span style=\"color:#214080\">:</span></p>"
+      },
+      "style": {
+        "paddingTop": 4,
+        "paddingBottom": 0,
+        "paddingX": 34,
+        "align": "justify"
+      }
+    },
+    {
+      "id": "co-notes",
+      "type": "list",
+      "props": {
+        "marker": "•",
+        "markerColor": "#3b3f44",
+        "items": [
+          {
+            "html": "<em>Tham gia nhóm <strong><span style=\"color:#214080\">Zalo</span></strong> &amp; <strong><span style=\"color:#214080\">Google Classroom</span></strong> trước ngày khai giảng.</em>"
+          },
+          {
+            "html": "<em>Đăng nhập Google Classroom bằng đúng địa chỉ email cá nhân đã sử dụng để đăng ký khóa học. (Quý Học viên vui lòng kiểm tra email, chấp nhận lời mời tham gia Classroom và hoàn tất việc đăng nhập ít nhất 30 phút trước giờ học đầu tiên.)</em>"
+          },
+          {
+            "html": "<em>Chuẩn bị máy tính/laptop có Internet ổn định (camera, micro và âm thanh hoạt động tốt).</em>"
+          },
+          {
+            "html": "<em>Tham gia lớp học đúng giờ (vào lớp trước giờ học 5 - 10')</em>"
+          },
+          {
+            "html": "<em>Chuẩn bị giáo trình, bút viết và vở ô ly.</em>"
+          },
+          {
+            "html": "<em>Để điện thoại ở chế độ im lặng hoặc rung trong thời gian học.</em>"
+          },
+          {
+            "html": "<em>Hạn chế xử lý việc riêng trong thời gian học.</em>"
+          }
+        ]
+      },
+      "style": {
+        "paddingTop": 4,
+        "paddingBottom": 0,
+        "paddingX": 34
+      }
+    },
+    {
+      "id": "co-closing",
+      "type": "text",
+      "props": {
+        "html": "<p>Nếu có bất kỳ thắc mắc hay cần hỗ trợ, Quý Học viên vui lòng phản hồi email này hoặc liên hệ <strong><span style=\"color:#214080\">Hotline: 0967 417 895</span></strong> để được giải đáp kịp thời.</p><p>Chúc Quý Học viên có một khóa học hiệu quả và nhiều trải nghiệm học tập tích cực.</p><p>Trân trọng,</p>"
+      },
+      "style": {
+        "paddingTop": 16,
+        "paddingBottom": 24,
+        "paddingX": 34,
+        "align": "justify"
+      }
+    },
+    {
+      "id": "co-logo",
+      "type": "image",
+      "props": {
+        "src": "https://res.cloudinary.com/vcmbh1dy/image/upload/v1796374294/emailmkt-ismart/image/image-07b91301-fc08-4bb2-974c-6f63297c6b8c.png",
+        "alt": "iSMART Education",
+        "width": 94,
+        "align": "center",
+        "radius": 0,
+        "link": "http://ismart.edu.vn"
+      },
+      "style": {
+        "paddingTop": 20,
+        "paddingBottom": 0,
+        "paddingX": 24,
+        "bg": "#fe4823"
+      }
+    },
+    {
+      "id": "co-footer",
+      "type": "footer",
+      "props": {
+        "html": "<p><strong>iSMART EDUCATION</strong></p><p><em>Trụ sở chính: Tầng 5, tòa nhà Centerpoint, 27 Lê Văn Lương, Thanh Xuân, Hà Nội</em></p><p><em>Hotline: 0967 417 895</em></p><p><a href=\"https://www.facebook.com/ismart.ecosystem\" style=\"color:#ffffff\">Facebook</a> · <a href=\"http://ismart.edu.vn\" style=\"color:#ffffff\">Website</a></p>",
+        "bg": "#fe4823",
+        "color": "#ffffff"
+      },
+      "style": {
+        "paddingTop": 12,
+        "paddingBottom": 28,
+        "paddingX": 24,
+        "align": "center"
+      }
+    }
+  ]
+}

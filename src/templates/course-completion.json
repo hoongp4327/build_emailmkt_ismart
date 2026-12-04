@@ -38,10 +38,10 @@
       "id": "cc-title",
       "type": "heading",
       "props": {
-        "html": "THƯ CẢM ƠN & CHÚC MỪNG HOÀN THÀNH KHÓA HỌC [HSK1]",
+        "html": "[ISMART EDUCATION] THƯ CẢM ƠN & CHÚC MỪNG HOÀN THÀNH KHÓA HỌC [HSK1]",
         "level": 1,
         "color": "#082e6f",
-        "fontSize": 22
+        "fontSize": 21
       },
       "style": {
         "paddingTop": 28,
@@ -51,52 +51,36 @@
       }
     },
     {
-      "id": "cc-intro",
+      "id": "cc-body",
       "type": "text",
       "props": {
-        "html": "<p>Kính gửi Quý Anh/Chị <strong>[Tên học viên]</strong>,</p><p>iSMART Education trân trọng cảm ơn Anh/Chị đã tin tưởng và đồng hành cùng chương trình Tiếng Trung <strong>[HSK1]</strong> trong thời gian qua.</p><p>Vậy là hành trình học tập của Anh/Chị tại khóa học đã chính thức hoàn thành. iSMART xin chúc mừng và trân trọng ghi nhận những nỗ lực của Anh/Chị trong suốt quá trình học tập.</p>"
+        "html": "<p>Kính gửi Quý Anh/Chị [Tên học viên],</p><p>ISMART Education trân trọng cảm ơn Anh/Chị đã tin tưởng và đồng hành cùng chương trình Tiếng Trung [HSK1] trong thời gian qua.</p><p>Vậy là hành trình học tập của Anh/Chị tại khóa học đã chính thức hoàn thành. ISMART xin chúc mừng và trân trọng ghi nhận những nỗ lực của Anh/Chị trong suốt quá trình học tập.</p><p>ISMART gửi Anh/Chị các tài liệu tổng kết khóa học gồm:</p>"
       },
       "style": {
         "paddingTop": 20,
-        "paddingBottom": 15,
+        "paddingBottom": 0,
         "paddingX": 34,
         "align": "justify"
       }
     },
     {
-      "id": "cc-docs",
-      "type": "infoCard",
+      "id": "cc-list",
+      "type": "list",
       "props": {
-        "title": "TÀI LIỆU TỔNG KẾT KHÓA HỌC",
-        "headerBg": "#082e6f",
-        "headerColor": "#ffffff",
-        "bodyBlocks": [
+        "marker": "•",
+        "markerColor": "#ff641c",
+        "items": [
           {
-            "id": "cc-docs-list",
-            "type": "list",
-            "props": {
-              "marker": "📄",
-              "markerColor": "#ff641c",
-              "items": [
-                {
-                  "html": "<strong>Báo cáo học tập cuối khóa:</strong> tổng hợp kết quả học tập và đánh giá sau khóa học (file đính kèm)."
-                },
-                {
-                  "html": "<strong>Chứng nhận hoàn thành khóa học Tiếng Trung [HSK1]:</strong> ghi nhận Anh/Chị đã hoàn thành chương trình học tại iSMART Education."
-                }
-              ]
-            },
-            "style": {
-              "paddingTop": 4,
-              "paddingBottom": 4,
-              "paddingX": 0
-            }
+            "html": "Báo cáo học tập cuối khóa: tổng hợp kết quả học tập và đánh giá sau khóa học (file đính kèm)"
+          },
+          {
+            "html": "Chứng nhận hoàn thành khóa học Tiếng Trung [HSK1]: ghi nhận Anh/Chị đã hoàn thành chương trình học [HSK1] tại iSMART Education."
           }
         ]
       },
       "style": {
-        "paddingTop": 0,
-        "paddingBottom": 24,
+        "paddingTop": 6,
+        "paddingBottom": 6,
         "paddingX": 34
       }
     },
@@ -107,7 +91,7 @@
         "html": "<p>Hy vọng những kiến thức và kỹ năng đã tích lũy trong khóa học sẽ trở thành nền tảng để Anh/Chị tiếp tục phát triển năng lực Tiếng Trung và chinh phục những mục tiêu mới.</p><p>iSMART rất mong sẽ tiếp tục đồng hành cùng Anh/Chị trong những chặng đường học tập tiếp theo.</p><p>Kính chúc Anh/Chị luôn nhiều sức khỏe, thành công và duy trì niềm yêu thích với Tiếng Trung!</p>"
       },
       "style": {
-        "paddingTop": 0,
+        "paddingTop": 10,
         "paddingBottom": 25,
         "paddingX": 34,
         "align": "justify"
@@ -117,7 +101,7 @@
       "id": "cc-footer",
       "type": "footer",
       "props": {
-        "html": "<p>Trân trọng,</p><p><strong>Phòng Vận hành Học thuật</strong><br>iSMART Education</p><p>Hotline: 0967 417 895</p>",
+        "html": "<p>Trân trọng,<br>ISMART Education<br>Phòng Vận hành Học thuật</p>",
         "bg": "#082e6f",
         "color": "#ffffff"
       },

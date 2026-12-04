@@ -38,10 +38,10 @@
       "id": "ai-title",
       "type": "heading",
       "props": {
-        "html": "MỜI BA MẸ ĐĂNG KÝ ĐÁNH GIÁ NĂNG LỰC TIẾNG ANH MIỄN PHÍ CHO CON 🎓",
+        "html": "MỜI BA MẸ ĐĂNG KÝ ĐÁNH GIÁ NĂNG LỰC TIẾNG ANH MIỄN PHÍ CHO CON CÙNG iSMART 🎓",
         "level": 1,
         "color": "#082e6f",
-        "fontSize": 22
+        "fontSize": 21
       },
       "style": {
         "paddingTop": 28,
@@ -54,7 +54,7 @@
       "id": "ai-intro",
       "type": "text",
       "props": {
-        "html": "<p>Kính gửi Quý Phụ huynh,</p><p>Thấu hiểu mong muốn đồng hành và định hướng lộ trình học tập chuẩn xác cho con ngay từ đầu, Trung tâm Tiếng Anh iSMART trân trọng gửi tặng bé suất tham gia <strong>Bài đánh giá năng lực Tiếng Anh 4 kỹ năng (Hoàn toàn miễn phí)</strong>.</p>"
+        "html": "<p>Kính gửi Quý Phụ huynh,</p><p>Thấu hiểu mong muốn đồng hành và định hướng lộ trình học tập chuẩn xác cho con ngay từ đầu, Trung tâm Tiếng Anh iSMART trân trọng gửi tặng bé suất tham gia Bài đánh giá năng lực Tiếng Anh 4 kỹ năng (Hoàn toàn miễn phí).</p>"
       },
       "style": {
         "paddingTop": 20,
@@ -67,7 +67,7 @@
       "id": "ai-structure",
       "type": "infoCard",
       "props": {
-        "title": "📌 CẤU TRÚC BÀI ĐÁNH GIÁ (TỔNG 45 PHÚT)",
+        "title": "📌 Cấu trúc bài đánh giá (Tổng thời gian 45 phút):",
         "headerBg": "#082e6f",
         "headerColor": "#ffffff",
         "bodyBlocks": [
@@ -79,10 +79,10 @@
               "markerColor": "#ff641c",
               "items": [
                 {
-                  "html": "<strong>Kỹ năng Nghe – Đọc – Viết (35 phút):</strong> Thực hiện trực tuyến linh hoạt qua Google Form."
+                  "html": "Kỹ năng Nghe – Đọc - Viết (35 phút): Thực hiện trực tuyến linh hoạt qua Google Form."
                 },
                 {
-                  "html": "<strong>Kỹ năng Nói (10 phút):</strong> Đánh giá trực tiếp 1-1 qua Zoom, giúp kiểm tra phản xạ giao tiếp và phát âm thực tế của bé."
+                  "html": "Kỹ năng Nói (10 phút): Đánh giá trực tiếp 1-1 qua Zoom, giúp kiểm tra phản xạ giao tiếp và phát âm thực tế của bé."
                 }
               ]
             },
@@ -104,7 +104,7 @@
       "id": "ai-benefits",
       "type": "infoCard",
       "props": {
-        "title": "🎁 QUYỀN LỢI DÀNH CHO PHỤ HUYNH & HỌC SINH",
+        "title": "🎁 Quyền lợi dành cho Phụ huynh & Học sinh:",
         "headerBg": "#082e6f",
         "headerColor": "#ffffff",
         "bodyBlocks": [
@@ -112,7 +112,7 @@
             "id": "ai-benefits-list",
             "type": "list",
             "props": {
-              "marker": "✓",
+              "marker": "•",
               "markerColor": "#ff641c",
               "items": [
                 {
@@ -141,38 +141,20 @@
       "id": "ai-register",
       "type": "text",
       "props": {
-        "html": "<p>🎯 <strong>Cách thức đăng ký:</strong> Ba mẹ vui lòng để lại bình luận hoặc nhắn tin trực tiếp thông tin (Họ tên bé, Năm sinh, Số điện thoại) để iSMART liên hệ xếp lịch sớm nhất.</p><p>📞 <strong>Hotline tư vấn trực tiếp: 0967 417 895</strong></p>"
+        "html": "<p>🎯 Cách thức đăng ký: Ba mẹ vui lòng để lại bình luận hoặc nhắn tin trực tiếp thông tin (Họ tên bé, Năm sinh, Số điện thoại) để iSMART liên hệ xếp lịch sớm nhất.</p><p>📞 Hotline tư vấn trực tiếp: 0967 417 895</p>"
       },
       "style": {
-        "paddingTop": 22,
-        "paddingBottom": 12,
+        "paddingTop": 0,
+        "paddingBottom": 25,
         "paddingX": 34,
-        "align": "justify",
-        "bg": "#eef7fc"
-      }
-    },
-    {
-      "id": "ai-cta",
-      "type": "button",
-      "props": {
-        "label": "Gọi hotline 0967 417 895",
-        "url": "tel:0967417895",
-        "align": "center",
-        "variant": "solid",
-        "color": "#ff641c"
-      },
-      "style": {
-        "paddingTop": 4,
-        "paddingBottom": 24,
-        "paddingX": 34,
-        "bg": "#eef7fc"
+        "align": "justify"
       }
     },
     {
       "id": "ai-footer",
       "type": "footer",
       "props": {
-        "html": "<p>Trân trọng cảm ơn Quý Phụ huynh!</p><p><strong>iSMART Education</strong></p>",
+        "html": "<p>Trân trọng cảm ơn Quý Phụ huynh!</p>",
         "bg": "#082e6f",
         "color": "#ffffff"
       },

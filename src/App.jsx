@@ -8,6 +8,12 @@ import { renderEmail } from './render/renderEmail.js'
 import { createBlock, createDefaultDoc } from './model/defaults.js'
 import { migrateV1toV2 } from './model/migrate.js'
 import { TEMPLATES, paymentNoticeDoc, ileadOfferDoc } from './templates/index.js'
+import {
+  getUserTemplates,
+  saveUserTemplate,
+  deleteUserTemplate,
+  findUserTemplateByName,
+} from './templates/userTemplates.js'
 import { compressImage, addRecentImage } from './editor/image/index.js'
 
 const STORAGE_KEY_V2 = 'ismart-email-builder-v2'
@@ -75,6 +81,7 @@ export default function App() {
   // Mobile tab chuyển đổi giữa [Danh sách khối] và [Xem trước] khi < 1024px
   const [mobileTab, setMobileTab] = useState('editor') // 'editor' | 'preview'
   const [templateMenuOpen, setTemplateMenuOpen] = useState(false)
+  const [userTemplates, setUserTemplates] = useState(() => getUserTemplates())
   const templateMenuRef = useRef(null)
 
   // Đóng dropdown mẫu email khi click ra ngoài
@@ -358,6 +365,39 @@ export default function App() {
     }
   }
 
+  // Lưu email đang soạn thành mẫu riêng trên máy (localStorage)
+  function handleSaveAsTemplate() {
+    const name = window.prompt('Đặt tên cho mẫu email này:', '')
+    if (name === null) return
+    if (!name.trim()) {
+      showToast('Vui lòng nhập tên mẫu.')
+      return
+    }
+    if (
+      findUserTemplateByName(name) &&
+      !window.confirm(`Đã có mẫu tên "${name.trim()}". Ghi đè mẫu cũ bằng email hiện tại?`)
+    ) {
+      return
+    }
+    try {
+      const { list, template, replaced } = saveUserTemplate(name, doc)
+      setUserTemplates(list)
+      showToast(replaced ? `✓ Đã cập nhật mẫu: ${template.name}` : `✓ Đã lưu mẫu: ${template.name}`)
+    } catch (err) {
+      showToast(err.message || 'Không lưu được mẫu.')
+    }
+  }
+
+  function handleDeleteUserTemplate(template) {
+    if (!window.confirm(`Xóa mẫu "${template.name}"? Không thể hoàn tác.`)) return
+    try {
+      setUserTemplates(deleteUserTemplate(template.id))
+      showToast(`✓ Đã xóa mẫu: ${template.name}`)
+    } catch (err) {
+      showToast(err.message || 'Không xóa được mẫu.')
+    }
+  }
+
   // Khởi tạo trang trắng mới
   function handleNewBlankDoc() {
     if (window.confirm('Tạo email trống mới? Mọi khối hiện tại trên trang sẽ bị xóa.')) {
@@ -460,8 +500,51 @@ export default function App() {
 
             {templateMenuOpen && (
               <div className="template-menu-popover">
-                <div className="template-menu-header">Mẫu email có sẵn</div>
                 <div className="template-menu-list">
+                  <button
+                    type="button"
+                    className="template-menu-item template-save-item"
+                    onClick={handleSaveAsTemplate}
+                  >
+                    <div className="template-item-top">
+                      <span className="template-item-name">💾 Lưu email hiện tại thành mẫu</span>
+                    </div>
+                    <div className="template-item-desc">Lưu trên trình duyệt của máy này để dùng lại sau</div>
+                  </button>
+                  <div className="template-menu-divider" />
+                  <div className="template-menu-header">Mẫu của tôi</div>
+                  {userTemplates.length === 0 ? (
+                    <div className="template-menu-empty">Chưa có mẫu nào. Bấm 💾 ở trên để lưu email đang soạn.</div>
+                  ) : (
+                    userTemplates.map((tmpl) => (
+                      <div key={tmpl.id} className="template-user-row">
+                        <button
+                          type="button"
+                          className="template-menu-item"
+                          onClick={() => handleSelectTemplate(tmpl)}
+                        >
+                          <div className="template-item-top">
+                            <span className="template-item-name">{tmpl.name}</span>
+                            <span className="template-item-badge">Mẫu của tôi</span>
+                          </div>
+                          <div className="template-item-desc">
+                            Lưu lúc {new Date(tmpl.savedAt).toLocaleString('vi-VN')}
+                          </div>
+                        </button>
+                        <button
+                          type="button"
+                          className="template-delete-btn"
+                          title={`Xóa mẫu "${tmpl.name}"`}
+                          aria-label={`Xóa mẫu ${tmpl.name}`}
+                          onClick={() => handleDeleteUserTemplate(tmpl)}
+                        >
+                          ✕
+                        </button>
+                      </div>
+                    ))
+                  )}
+                  <div className="template-menu-divider" />
+                  <div className="template-menu-header">Mẫu email có sẵn</div>
                   {TEMPLATES.map((tmpl) => (
                     <button
                       key={tmpl.id}
